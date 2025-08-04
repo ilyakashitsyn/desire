@@ -1,0 +1,13 @@
+.way {
+  padding: 50px 0 10px;
+
+  &__title {
+    @include reset-model;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  @include bp(sm) {
+    padding: 80px 0 30px;
+  }
+}

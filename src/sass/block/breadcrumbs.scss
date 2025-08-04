@@ -1,0 +1,22 @@
+.breadcrumbs {
+  padding: 13px 14px;
+  background: rgba(#DFDFDF, .5);
+  z-index: 5;
+
+  &__list {
+    @include reset-list;
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  &__item:not(:last-child)::after {
+    content: '/';
+    margin-left: -4px;
+    margin-right: 4px;
+  }
+
+  &__link {
+    @include reset-link;
+    @include font(14px, 28px);
+  }
+}

@@ -1,0 +1,51 @@
+.contact-slider {
+  padding-top: 50px;
+  display: none;
+
+  @include bp(sm) {
+    padding-top: 100px;
+    display: block;
+  }
+
+  &__list {
+    @include reset-list;
+    margin-bottom: 30px;
+  }
+
+  &__item {
+    position: relative;
+
+    &:hover {
+      .contact-slider__info {
+        opacity: 1;
+        background-color: rgba(#fff, .6);
+      }
+    }
+  }
+
+  &__link {
+    @include reset-link;
+  }
+
+  &__img {
+    min-height: 170px;
+    min-width: 170px;
+    object-fit: cover;
+  }
+
+  &__info {
+    position: absolute;
+    inset: 0;
+    padding-left: 10px;
+    padding-right: 30px;
+    display: flex;
+    align-items: center;
+    opacity: 0;
+    transition: opacity .5s, background-color .5s;
+  }
+
+  &__title {
+    @include reset-model;
+    text-align: center;
+  }
+}

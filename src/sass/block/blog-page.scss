@@ -1,0 +1,135 @@
+.blog-page {
+  padding-bottom: 66px;
+
+  &__content {
+    padding-top: 30px;
+    grid-row: 2 / 3;
+    grid-column: 1 / 13;
+
+    @include bp(xl) {
+      padding-top: 60px;
+      grid-row: initial;
+      grid-column: span 8;
+    }
+  }
+
+  &__item {
+    padding-bottom: 45px;
+
+    @include bp(xl) {
+      padding-bottom: 70px;
+    }
+  }
+
+  &__item-img {
+    max-width: 100%;
+
+    @include bp(md) {
+      max-width: 730px;
+    }
+  }
+
+  &__details {
+    @include font-opensans-semibold;
+    @include font(14px, 28px);
+    color: #707070;
+    margin: 10px 0;
+  }
+
+  &__link {
+    @include reset-link;
+  }
+
+  &__author {
+    font-style: normal;
+    transition: color .3s ease-in-out;
+
+    &:hover {
+      color: $color-text-dark;
+    }
+  }
+
+  &__category {
+    transition: color .3s ease-in-out;
+
+    &:hover {
+      color: $color-text-dark;
+    }
+  }
+
+  &__item-link {
+    @include reset-link;
+
+    &:focus {
+      outline: none;
+    }
+
+    &.focus-visible {
+      outline: 2px solid $color-active;
+      outline-offset: 2px;
+    }
+  }
+
+  &__title{
+    @include reset-model;
+    margin-bottom: 6px;
+
+    &:hover {
+      color: #000;
+    }
+  }
+
+  &__text {
+    @include reset-model;
+  }
+
+  &__blockquote {
+    text-align: center;
+    background: rgba(223, 223, 223, 0.50);
+    margin: 0;
+    padding: 14px 24px;
+    margin-top: 0;
+    margin-bottom: 50px;
+
+    & > p {
+      @include reset-model;
+      @include font-opensans-light;
+      @include font(22px, 36px);
+      color: $color-text-dark;
+      padding-bottom: 23px;
+      margin-bottom: 23px;
+      position: relative;
+
+      &::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 2px;
+        width: 200px;
+        margin: 0 auto;
+        background-color: #979797;
+        border-radius: 1px;
+      }
+
+      @include bp(md) {
+        @include font(24px, 38px);
+      }
+    }
+
+    & > cite {
+      @include font-montserrat-bold;
+      @include font(16px, 22px);
+      color: rgba($color-text-dark, .9);
+    }
+
+    @include bp(md) {
+      padding: 54px 64px;
+    }
+
+    @include bp(xl) {
+      margin-top: 70px;
+    }
+  }
+}

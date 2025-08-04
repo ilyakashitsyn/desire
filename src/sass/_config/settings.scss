@@ -1,0 +1,85 @@
+// Быстрый вызов флекса
+.flex {
+    display: flex;
+}
+// 12-ти колоночная сетка по гриду
+.grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: $gap-offset;
+
+    grid-template-rows: repeat(3, min-content);
+}
+
+// Прикрепляем footer к низу
+.main {
+  display: flex;
+  flex-direction: column;
+  // min-height: 87.65vh;
+  min-height: 100vh;
+}
+
+// Во всю ширину экрана
+.container-fluid {
+  max-width: $wrapper-max;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  margin-top: auto;
+}
+
+// Блокировка фокуса на мобильных устройствах
+.js-focus-visible :focus:not(.focus-visible) {
+    outline: none;
+}
+
+// Блокировка скрола при открытии мобильного меню
+.dis-scroll {
+    position: fixed;
+    left: 0;
+    top: 0;
+    overflow: hidden;
+    width: 100%;
+    height: 100vh;
+    overscroll-behavior: none;
+}
+
+.page--ios .dis-scroll {
+    position: relative;
+}
+
+// Вызов бургера для мобильного меню
+.burger {
+    @include burger;
+    color: $color-text-dark;
+
+    @include bp(sm) {
+        display: none;
+    }
+}
+
+// Пагинация для swiper
+.swiper-pagination-horizontal {
+  display: flex;
+  justify-content: center;
+}
+
+.swiper-pagination-bullet {
+  display: inline-block;
+  height: 8px;
+  width: 8px;
+  background: $color-text-dark;
+  border-radius: 50%;
+  margin: 0 15px;
+  cursor: pointer;
+  position: relative;
+  z-index: 10;
+
+  &-active {
+    background: #FFEF35;
+  }
+}

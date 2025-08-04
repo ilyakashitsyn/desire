@@ -1,0 +1,121 @@
+.menu {
+    padding-right: 15px;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    width: 80%;
+    height: 100vh;
+    background-color: #fff;
+    flex-direction: column;
+    align-items: flex-start !important;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease-in-out, visibility 0.3s ease-in-out;
+    visibility: hidden;
+
+    @include bp(sm) {
+      position: relative;
+      z-index: 0;
+      width: auto;
+      height: auto;
+      padding: 0;
+      background-color: transparent;
+      flex-direction: row;
+      align-items: normal;
+      transform: none;
+      visibility: visible;
+    }
+
+    &.nav.menu--active {
+      box-shadow: -2px 3px 15px rgba(0,0,0,.3);
+    }
+
+    &.nav.menu--active.pt-first-menu-mobile {
+      padding-top: 90px;
+      z-index: 11;
+    }
+
+    &.nav.menu--active.pt-second-menu-mobile {
+      padding-top: 200px;
+      z-index: 11;
+      height: 0;
+      width: 0;
+      background: transparent;
+      box-shadow: none;
+    }
+
+    &__list {
+        display: block;
+        @include reset-list;
+
+        @include bp(sm) {
+          display: flex;
+        }
+    }
+
+    &__list-item  + &__list-item {
+      padding-left: 15px;
+      margin-top: 15px;
+
+      @include bp(sm) {
+        padding-left: 35px;
+        margin-top: 0;
+      }
+    }
+
+    &__list-item  {
+      padding-right: 0;
+      padding-left: 15px;
+
+      @include bp(sm) {
+        padding-left: 0;
+      }
+
+      @include bp(md) {
+        padding-right: 45px;
+      }
+    }
+
+    &__list-link {
+        @include reset-link;
+        @include font-montserrat-bold;
+        @include font(36px, 42px);
+        color: rgba($color-text-dark, 0.9);
+
+        &--active {
+          padding-bottom: 4px;
+          position: relative;
+
+          &::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            border-radius: 1px;
+            background-color: rgba($color-text-dark, .7);
+          }
+        }
+
+        &:hover {
+          border-radius: 1px;
+          border-bottom: 2px solid rgba($color-text-dark, .7);
+          padding-bottom: 2px;
+        }
+
+        @include bp(sm) {
+          @include font(16px, 22px);
+        }
+
+        &:focus {
+          outline: none;
+        }
+
+        &.focus-visible {
+          outline: 2px solid $color-active;
+          outline-offset: 2px;
+        }
+    }
+}

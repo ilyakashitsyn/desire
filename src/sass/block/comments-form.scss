@@ -1,0 +1,81 @@
+.comments-form {
+  display: flex;
+  flex-wrap: wrap;
+
+  &__title {
+    @include reset-model;
+    margin-bottom: 25px;
+  }
+
+  &__textarea {
+    @include reset-input;
+    @include font(16px, 27px);
+    border-radius: 24px;
+    border: 1px solid #DFDFDF;
+    resize: none;
+    min-height: 125px;
+    width: 100%;
+    padding: 14px 15px;
+    margin-bottom: 12px;
+
+    &::placeholder {
+      @include font-opensans-regular;
+      color: #A1A1A1;
+    }
+  }
+
+  &__input + &__input {
+    margin-left: 0;
+
+    @include bp(sm) {
+      margin-left: 10px;
+    }
+  }
+
+  &__input {
+    @include reset-input;
+    @include font(16px, 27px);
+    border-radius: 20px;
+    border: 1px solid #DFDFDF;
+    padding: 6px 15px;
+    margin-bottom: 20px;
+    width: 100%;
+
+    &::placeholder {
+      @include font-opensans-regular;
+      color: #A1A1A1;
+    }
+
+    @include bp(sm) {
+      width: 48.9%;
+    }
+
+    @include bp(md) {
+      width: 49.3%;
+    }
+  }
+
+  &__label {
+    @include font(14px, 28px);
+    color: #A1A1A1;
+    width: 100%;
+    margin-bottom: 20px;
+    cursor: pointer;
+  }
+
+  &__btn {
+    @include reset-button;
+    @include font-opensans-semibold;
+    @include font(16px, 28px);
+    color: #FFFFF0;
+    min-width: 160px;
+    border-radius: 21px;
+    background: $color-text-dark;
+    padding: 6px 12px;
+    transition: background .3s ease-in-out;
+
+    &:hover {
+      background: darken($color-text-dark, 10%);
+    }
+  }
+}

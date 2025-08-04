@@ -1,0 +1,31 @@
+.partners {
+  padding: 16px 0 15px;
+
+  &__list {
+    @include reset-list;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    @include bp(md) {
+      flex-wrap: nowrap;
+    }
+  }
+
+  &__items {
+    margin: 0 auto;
+    width: 45%;
+
+    @include bp(xsm) {
+      width: 30%;
+    }
+
+    @include bp(sm) {
+      width: 30%;
+    }
+
+    @include bp(md) {
+      width: auto;
+    }
+  }
+}

@@ -1,0 +1,159 @@
+.contact {
+  padding-bottom: 50px;
+
+  @include bp(sm) {
+    padding-bottom: 100px;
+  }
+
+  &__title {
+    @include reset-model;
+    padding-bottom: 22px;
+    margin-bottom: 22px;
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      height: 2px;
+      width: 200px;
+      background-color: #6D7278;
+    }
+  }
+
+  &__wrap {
+    padding-left: 0;
+
+    @include bp(md) {
+      padding-left: 280px;
+    }
+  }
+
+  &__social-list {
+    @include reset-list;
+    display: flex;
+    margin-bottom: 20px;
+    justify-content: center;
+
+    @include bp(xl) {
+      justify-content: initial;
+    }
+  }
+
+  &__social-item + &__social-item {
+    margin-left: 40px;
+  }
+
+  &__social-link {
+    @include reset-link;
+
+    & > svg {
+      fill: #707070;
+      transition: fill .3s ease-in-out;
+
+      &:hover {
+        fill: $color-text-dark;
+      }
+    }
+  }
+
+  &__text {
+    @include reset-model;
+    color: #A1A1A1;
+    margin-bottom: 10px;
+  }
+
+  &__phone {
+    @include reset-link;
+    color: $color-text-base;
+  }
+
+  &__address {
+    margin-bottom: 16px;
+  }
+
+  &__email {
+    @include font-opensans-semibold;
+    @include font(14px, 28px);
+    color: $color-text-dark;
+    display: inline-block;
+    text-decoration: none;
+    margin-bottom: 22px;
+    padding-left: 30px;
+    position: relative;
+
+    &::before {
+      content: '';
+      position: absolute;
+      background-image: url('../img/icon/icon-envelope.svg');
+      top: 8px;
+      left: 0;
+      width: 16px;
+      height: 12px;
+    }
+  }
+
+  &__form {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    flex-direction: column;
+
+    @include bp(sm) {
+      flex-direction: initial;
+    }
+  }
+
+  &__form-input {
+    @include reset-input;
+    @include font(16px, 27px);
+    border-radius: 20px;
+    border: 1px solid #DFDFDF;
+    padding: 6px 17px;
+    margin-bottom: 13px;
+    width: 100%;
+
+    &::placeholder {
+      @include font-opensans-regular;
+      color: #A1A1A1;
+    }
+
+    &:focus {
+      outline: none;
+    }
+
+    &.focus-visible {
+      outline: 2px solid $color-active;
+    }
+
+    @include bp(sm) {
+      width: 49.5%;
+    }
+  }
+
+  &__form-textarea {
+    @include reset-input;
+    @include font(16px, 27px);
+    border-radius: 24px;
+    border: 1px solid #DFDFDF;
+    resize: none;
+    min-height: 125px;
+    width: 100%;
+    padding: 14px 17px;
+    margin-bottom: 20px;
+
+    &::placeholder {
+      @include font-opensans-regular;
+      color: #A1A1A1;
+    }
+
+    &:focus {
+      outline: none;
+    }
+
+    &.focus-visible {
+      outline: 2px solid $color-active;
+    }
+  }
+}

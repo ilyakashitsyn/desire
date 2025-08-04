@@ -1,0 +1,89 @@
+.slider {
+
+  &__item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  &__img {
+    margin-left: -5%;
+    max-width: 40%;
+    height: auto;
+    object-fit: cover;
+    display: none !important;
+
+    @include bp(xsm) {
+      display: block !important;
+    }
+
+    @include bp(sm) {
+      margin-left: 0%;
+      max-width: 45%;
+    }
+
+    @include bp(lg) {
+      margin-left: -6%;
+      max-width: 45%;
+    }
+
+    @include bp(xl) {
+      margin-left: -15%;
+      max-width: 703px;
+      height: 825px;
+    }
+  }
+
+  &__info {
+    max-width: 85%;
+    margin-left: -15%;
+
+    @include bp(xxs) {
+      margin-left: 0%;
+    }
+
+    @include bp(xsm) {
+      max-width: 645px;
+      margin-left: 5px;
+    }
+
+    @include bp(lg) {
+      margin-left: 25px;
+    }
+  }
+
+  &__title {
+    @include reset-model;
+    padding-bottom: 26px;
+    margin-bottom: 26px;
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 1px;
+      width: 185px;
+      background:#6D7278;
+
+    }
+  }
+
+  &__text {
+    @include reset-model;
+    max-width: 250px;
+
+    @include bp(md) {
+      max-width: 350px;
+    }
+
+    @include bp(lg) {
+      max-width: 400px;
+    }
+
+    @include bp(xxl) {
+      max-width: 585px;
+    }
+  }
+}

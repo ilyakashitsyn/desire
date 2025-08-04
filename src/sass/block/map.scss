@@ -1,0 +1,21 @@
+.map {
+  margin-top: 0;
+  margin-bottom: 25px;
+
+  iframe {
+    height: 378px;
+
+    @include bp(sm) {
+      height: 478px;
+    }
+
+    @include bp(md) {
+      height: 578px;
+    }
+  }
+
+  @include bp(md) {
+    margin-top: -54px;
+    margin-bottom: 50px;
+  }
+}

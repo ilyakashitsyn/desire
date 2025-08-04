@@ -1,0 +1,31 @@
+.popup {
+  background: url('../img/popup-placeholder.webp') no-repeat;
+  background-position: top center;
+  background-size: cover;
+  min-height: 200px;
+  @include flex-center;
+
+  &__btn-link {
+
+    &:focus {
+      outline: none;
+    }
+
+    &.focus-visible {
+      outline: 2px solid $color-active;
+      border-radius: 5px;
+    }
+  }
+
+  @include bp(xsm) {
+    min-height: 250px;
+  }
+
+  @include bp(sm) {
+    min-height: 314px;
+  }
+
+  @include bp(md) {
+    min-height: 414px;
+  }
+}

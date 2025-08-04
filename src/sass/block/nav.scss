@@ -1,0 +1,12 @@
+.nav {
+  display: none;
+
+  @include bp(xs) {
+      display: inherit;
+  }
+
+  &.menu--active {
+      transform: none;
+      visibility: visible;
+  }
+}

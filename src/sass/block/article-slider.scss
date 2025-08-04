@@ -1,0 +1,56 @@
+.article-slider {
+  position: relative;
+
+  &__img {
+    max-width: 95%;
+
+    @include bp(md) {
+      max-width: 730px;
+    }
+  }
+
+  &__btn {
+    position: absolute;
+    top: 80px;
+    z-index: 10;
+    cursor: pointer;
+    display: flex;
+
+    @include bp(xsm) {
+      top: 115px;
+    }
+
+    @include bp(sm) {
+      top: 150px;
+    }
+
+    @include bp(md) {
+      top: 27.6%;
+    }
+  }
+
+  &__btn-prev {
+    padding-left: 16px;
+  }
+
+  &__btn-next {
+    padding-right: 16px;
+    margin-left: 270px;
+
+    @include bp(xxs) {
+      margin-left: 540%;
+    }
+
+    @include bp(xsm) {
+      margin-left: 750%;
+    }
+
+    @include bp(sm) {
+      margin-left: 945%;
+    }
+
+    @include bp(md) {
+      margin-left: 1300%;
+    }
+  }
+}

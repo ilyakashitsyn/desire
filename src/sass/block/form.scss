@@ -1,0 +1,69 @@
+.form {
+  display: flex;
+
+  @media (max-width: 375px) {
+    display: block;
+  }
+
+  &__input {
+    @include reset-input;
+    padding: 6px 10px 6px 18px;
+    border-radius: 21px;
+    border: 1px solid rgba($color-text-dark, 0.7);
+    width: 100%;
+
+    &::placeholder {
+      @include font-opensans-regular;
+      @include font(16px, 28px);
+      color: #A1A1A1;
+    }
+
+    @media (max-width: 375px) {
+      line-height: 23px;
+    }
+
+    &:focus {
+      outline: none;
+    }
+
+    &.focus-visible {
+      outline: 2px solid $color-active;
+    }
+  }
+
+  &__button {
+    @include reset-button;
+    @include font-opensans-semibold;
+    @include font(16px, 28px);
+    color: #FFFFF0;
+    min-width: 160px;
+    border-radius: 21px;
+    background: $color-text-dark;
+    padding: 6px 12px;
+    margin-left: 9px;
+    transition: background .3s ease-in-out;
+
+    &--contact-form {
+      min-width: 180px;
+      margin-left: 0;
+    }
+
+    @media (max-width: 375px) {
+      width: 100%;
+      margin-left: 0;
+      margin-top: 10px;
+    }
+
+    &:hover {
+      background: darken($color-text-dark, 10%);
+    }
+
+    &:focus {
+      outline: none;
+    }
+
+    &.focus-visible {
+      outline: 2px solid $color-active;
+    }
+  }
+}

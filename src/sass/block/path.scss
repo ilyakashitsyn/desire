@@ -1,0 +1,133 @@
+.path {
+
+  &__list {
+    @include reset-list;
+  }
+
+  &__group {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    border-bottom: none;
+    margin: 0 auto;
+
+    @include bp(sm) {
+      align-items: flex-end;
+      flex-direction: initial;
+      border-bottom: 2px solid rgba($color-text-dark, .7);
+      position: relative;
+    }
+
+    &::before {
+      content: '';
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: $color-text-dark;
+      display: none;
+
+        @include bp(sm) {
+          display: block;
+        }
+    }
+  }
+
+  &__item {
+    display:flex;
+    flex-wrap: wrap;
+    align-items: center;
+    width: 250px;
+    height: 100%;
+    position: relative;
+
+    @include bp(xxs) {
+      width: 350px;
+    }
+
+    @include bp(sm) {
+      width: 250px;
+    }
+
+    &--design,
+    &--production {
+      padding-bottom: 38px;
+    }
+
+    &--measure {
+      padding: 0 0 30px;
+      margin-left: 0;
+      margin: 0 auto;
+
+      &:before {
+        position: absolute;
+        content: '';
+        top: 0;
+        left: 0;
+        height: 20px;
+        width: 2px;
+        background-color: rgba($color-text-dark, .7);
+        display: none;
+
+        @include bp(sm) {
+          display: block;
+        }
+      }
+
+      @include bp(sm) {
+        position: relative;
+        padding: 38px 0 30px;
+        margin-left: 40%;
+      }
+
+      @include bp(md) {
+        margin-left: 305px;
+      }
+    }
+
+    &--production {
+      margin-left: 0;
+      order: 1;
+
+      &::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        height: 20px;
+        width: 2px;
+        background-color: rgba($color-text-dark, .7);
+        display: none;
+
+        @include bp(sm) {
+          display: block;
+        }
+      }
+
+      @include bp(sm) {
+        margin-left: 10%;
+        order: 0;
+      }
+
+      @include bp(md) {
+        margin-left: 250px;
+      }
+
+      @include bp(lg) {
+        margin-left: 317px;
+      }
+    }
+  }
+
+  &__title {
+    @include reset-model;
+    margin-left: 13px;
+  }
+
+  &__descr {
+    @include reset-model;
+    margin-top: 13px;
+  }
+}

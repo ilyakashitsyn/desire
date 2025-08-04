@@ -1,0 +1,37 @@
+.pagination {
+  display: flex;
+  grid-row: 3;
+  grid-column: 5 / 8;
+
+  @include bp(xl) {
+    grid-row: initial;
+    grid-column: 4 / span 2;
+  }
+
+  &__arrow {
+
+    &--disabled {
+      visibility: hidden;
+    }
+  }
+
+  &__list {
+    @include reset-list;
+    display: flex;
+  }
+
+  &__list-item {
+    @include font-opensans-semibold;
+    @include font(14px, 28px);
+    color: #707070;
+    margin: 0 12px;
+  }
+
+  &__list-link {
+    @include reset-link;
+
+    &--active {
+      color: $color-text-dark;
+    }
+  }
+}

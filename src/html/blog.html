@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+@@include('chunk/head.html')
+
+<body>
+
+  <div class="wrapper">
+
+    @@include('chunk/header.html')
+
+    <main class="main">
+
+      @@include('chunk/breadcrumbs.html')
+
+      @@include('chunk/page-blog.html')
+
+      @@include('chunk/footer.html')
+
+    </main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+  <script>
+    Fancybox.bind('[data-fancybox="video"]', {
+      //
+    });
+  </script>
+</body>
+
+</html>

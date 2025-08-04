@@ -1,0 +1,9 @@
+.btn {
+  @include reset-button;
+  @include font-opensans-regular;
+  @include font(14px, 28px);
+  color: $color-text-dark-light;
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: 1px solid rgba(#454647, .5);
+}

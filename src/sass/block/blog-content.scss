@@ -1,0 +1,60 @@
+.blog-content {
+
+  &__list {
+    @include reset-list;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    @include bp(md) {
+      flex-direction: initial;
+    }
+  }
+
+  &__item {
+    width: 100%;
+  }
+
+  &__link {
+    @include reset-link;
+    transition: color .5s;
+
+    &:focus {
+      outline: none;
+    }
+
+    &.focus-visible {
+      outline: 2px solid $color-active;
+      outline-offset: 2px;
+    }
+  }
+
+  &__details {
+    @include font-opensans-semibold;
+    @include font(14px, 28px);
+    color: #707070;
+    margin: 10px 0;
+  }
+
+  &__author {
+    font-style: normal;
+
+    &:hover {
+      color: $color-text-dark;
+    }
+  }
+
+  &__category {
+    &:hover {
+      color: $color-text-dark;
+    }
+  }
+
+  &__title {
+    @include reset-model;
+
+    &:hover {
+      color: #000;
+    }
+  }
+}

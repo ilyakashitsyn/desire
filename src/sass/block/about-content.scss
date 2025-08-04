@@ -1,0 +1,37 @@
+.about-content {
+  padding: 50px 0 40px;
+
+  @include bp(md) {
+    padding: 130px 0 40px;
+  }
+
+  &__title {
+    @include reset-model;
+    padding-bottom: 22px;
+    margin-bottom: 22px;
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 200px;
+      height: 2px;
+      background-color: #6D7278;
+    }
+  }
+
+  &__text {
+    padding-left: 0;
+
+    & > p {
+      @include reset-model;
+      margin-bottom: 30px;
+    }
+
+    @include bp(md) {
+      padding-left: 280px;
+    }
+  }
+}

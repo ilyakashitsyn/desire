@@ -1,0 +1,147 @@
+.title {
+  @include font-montserrat-bold;
+  color: $color-text-dark;
+
+  &--footer {
+    @include font(16px, 23px);
+  }
+
+  &--slider {
+    @include font(42px, 49px);
+
+    @include bp(sm) {
+      @include font(48px, 55px);
+    }
+
+    @include bp(md) {
+      @include font(60px, 67px);
+    }
+
+    @include bp(lg) {
+      @include font(82px, 90px);
+    }
+
+    @include bp(xxl){
+      @include font(110px, 134px);
+    }
+  }
+
+  &--new-collection {
+    @include font(30px, 45px);
+
+    @include bp(sm) {
+      @include font(36px, 51px);
+    }
+  }
+
+  &--collection {
+    @include font(20px, 24px);
+  }
+
+  &--decor {
+    @include font(45px, 65px);
+
+    @include bp(md) {
+      @include font(60px, 80px);
+    }
+  }
+
+  &--way {
+    @include font(30px, 45px);
+
+    @include bp(sm) {
+      @include font(36px, 51px);
+    }
+  }
+
+  &--path {
+    @include font(16px, 23px);
+  }
+
+  &--blog {
+    @include font(30px, 45px);
+
+    @include bp(sm) {
+      @include font(36px, 51px);
+    }
+  }
+
+  &--blog-content {
+    @include font(21px, 35px);
+
+    @include bp(sm) {
+      @include font(24px, 38px);
+    }
+  }
+
+  &--placeholder {
+    @include font(46px, 66px);
+
+    @include bp(sm) {
+      @include font(60px, 80px);
+    }
+  }
+
+  &--about-content {
+    @include font(30px, 46px);
+
+    @include bp(md) {
+      @include font(36px, 60px);
+    }
+  }
+
+  &--inspiration {
+    @include font(30px, 46px);
+
+    @include bp(md) {
+      @include font(36px, 60px);
+    }
+  }
+
+  &--contact {
+    @include font(30px, 46px);
+
+    @include bp(md) {
+      @include font(36px, 60px);
+    }
+  }
+
+  &--contact-slider {
+    @include font(16px, 22px);
+    color: rgba($color-text-dark, 0.9);
+  }
+
+  &--aside {
+    @include font(16px, 23px);
+  }
+
+  &--recent-posts {
+    @include font(16px, 23px);
+  }
+
+  &--posts {
+    @include font-opensans-regular;
+    @include font(16px, 27px);
+    color: $color-text-base;
+  }
+
+  &--tags {
+    @include font(16px, 23px);
+  }
+
+  &--blog-page {
+    @include font(22px, 36px);
+
+    @include bp(md) {
+      @include font(24px, 38px);
+    }
+  }
+
+  &--comments {
+    @include font(20px, 31px);
+  }
+
+  &--comments-form {
+    @include font(16px, 23px);
+  }
+}

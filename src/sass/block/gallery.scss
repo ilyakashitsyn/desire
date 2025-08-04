@@ -1,0 +1,48 @@
+.gallery {
+  padding: 10px 0 45px;
+
+  @include bp(sm) {
+    padding: 80px 0 90px;
+  }
+
+  &__buttons {
+    text-align: center;
+    margin-bottom: 10px;
+
+    @include bp(md) {
+      margin-bottom: 40px;
+    }
+  }
+
+  &__btn {
+    padding: 3px 6px;
+    margin-bottom: 10px;
+
+    &:focus {
+      outline: none;
+    }
+
+    &.focus-visible {
+      outline: 2px solid $color-active;
+    }
+
+    @include bp(md) {
+      padding: 6px 16px;
+      margin-bottom: 0;
+    }
+  }
+
+  &__btn + &__btn {
+    margin-left: 0;
+
+    @include bp(md) {
+      margin-left: 25px;
+    }
+  }
+
+  .mixitup-control-active {
+    color: $color-text-dark;
+    background-color: rgba(#FFEF35, .5);
+    border-color: transparent;
+  }
+}

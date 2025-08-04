@@ -1,0 +1,42 @@
+// Ограничение макета
+$wrapper-max: 1920px !default;
+$wrapper-min: 280px !default;
+
+// Контейнер
+$container-max-widths: 1140px;
+$container-padding: 15px;
+
+// Отступы
+$gap-offset: 30px;
+
+// Контрольные точки
+$breakpoints: (
+  xs: 0,
+  xxs: 370px,
+  xsm: 476px,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1400px
+) !default;
+
+
+// Шрифт
+$font-family-base: 'Open Sans';
+$font-size-base: 16px;
+$line-height-base: 27px;
+$font-weight-base: 400;
+$font-style-base: normal;
+
+
+// Цвета
+$color-bg-base: #fff;
+
+$color-text-base: #5A5A5A;
+$color-text-light: #fff;
+$color-text-dark: #363838;
+$color-text-dark-light: #8F8D8D;
+
+$color-accent: #FFEF35;
+$color-active: #26c6da;
